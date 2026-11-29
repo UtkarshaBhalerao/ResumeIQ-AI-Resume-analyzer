@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ResumeIQ — AI Resume Analyzer & ATS Optimizer
 
 **ResumeIQ** is a full-stack AI/NLP web application built with **React + Vite** on the frontend and **Python + FastAPI + Scikit-learn** on the backend. It parses real PDF and DOCX resumes, generates an explainable ATS readiness score, extracts categorized technical and soft skills, compares resumes against job descriptions using **TF-IDF + Cosine Similarity**, and produces tailored improvement recommendations.
@@ -112,3 +113,4 @@ ResumeIQ works out of the box **without** MongoDB. To enable persistent storage 
 1. Start MongoDB locally on `mongodb://localhost:27017` (or configure `MONGODB_URI` in `backend/.env`).
 2. Copy `backend/.env.example` to `backend/.env` and customize if needed.
 3. Restart Uvicorn — the sidebar indicator and `/api/health` will automatically show `MongoDB Storage: Connected`.
+ 
