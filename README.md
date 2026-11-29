@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # ResumeIQ — AI Resume Analyzer & ATS Optimizer
 
 **ResumeIQ** is a full-stack AI/NLP web application built with **React + Vite** on the frontend and **Python + FastAPI + Scikit-learn** on the backend. It parses real PDF and DOCX resumes, generates an explainable ATS readiness score, extracts categorized technical and soft skills, compares resumes against job descriptions using **TF-IDF + Cosine Similarity**, and produces tailored improvement recommendations.
